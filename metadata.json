@@ -1,0 +1,7 @@
+{
+  "name": "PleasureHotel",
+  "description": "A premium hotel management and booking platform featuring real-time availability, an admin dashboard, and elegant responsive design for the Pleasure Hotel brand.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
